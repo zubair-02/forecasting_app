@@ -1,0 +1,7 @@
+pandas
+numpy
+xgboost
+statsmodels
+streamlit
+plotly
+pyarrow
